@@ -1,0 +1,82 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1200px;height:630px;overflow:hidden;background:#F4EEE4}
+body{font-family:"Open Sans",sans-serif;color:#1E1410;position:relative;background:#F4EEE4 {{GRAIN}}}
+.lt{position:absolute;left:64px;top:56px;width:560px}
+.logo{display:flex;align-items:center;gap:12px;will-change:transform,opacity}
+.logo .mk{height:44px;width:auto}.logo .wd{height:13px;width:82px}
+.eb{font:500 15px/1 "IBM Plex Mono";letter-spacing:.12em;text-transform:uppercase;color:#A8351A;margin-top:40px;display:flex;align-items:center;gap:10px}
+.eb::before{content:"";width:26px;height:2px;background:currentColor}
+h1{font-weight:800;font-size:76px;line-height:1.0;letter-spacing:-.025em;text-transform:uppercase;margin-top:18px}
+h1 .l{display:block;overflow:hidden;padding:.2em .14em .12em;margin:-.2em -.14em -.12em}
+h1 .l>span{display:inline-block;white-space:nowrap;will-change:transform}
+.it{font-family:"Zilla Slab";font-style:italic;font-weight:600;text-transform:none;color:#A8351A;font-size:1.08em;letter-spacing:-.02em;line-height:.9}
+.ph{font:500 22px/1 "IBM Plex Mono";margin-top:26px;letter-spacing:.02em}
+.ph b{display:inline-block;background:#F25B3A;padding:8px 14px;border-radius:999px;font-weight:500}
+.sheet{position:absolute;right:56px;top:40px;width:500px;background:#FFFDF8;border:1.5px solid #1E1410;border-radius:6px;box-shadow:10px 10px 0 -1px #EAE2D4,10px 10px 0 0 #1E1410;overflow:hidden;will-change:transform,opacity}
+.grid{padding:18px 18px 8px;background-image:linear-gradient(rgba(30,20,16,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(30,20,16,.055) 1px,transparent 1px);background-size:24px 24px}
+.tb{display:grid;grid-template-columns:1.3fr 1fr 1fr;border-top:1.5px solid #1E1410;font:500 12px/1.3 "IBM Plex Mono";letter-spacing:.06em;text-transform:uppercase}
+.tb div{padding:8px 12px;border-left:1px solid rgba(30,20,16,.28)}.tb div:first-child{border:0}
+.tb small{display:block;color:#5E5048;font-size:11px;letter-spacing:.12em}
+.house{width:100%;height:auto;overflow:visible}
+.house .ln{fill:none;stroke:#1E1410;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;stroke-dasharray:1}
+.house .shell{stroke-width:3}.house .slab{stroke-width:2.5}.house .gr{stroke-width:2}.house .ht{stroke:rgba(30,20,16,.28)}
+.house .dash{stroke:#5E5048}
+.house .f,.house .fw{fill:rgba(242,91,58,0)}.house .s{fill:none;stroke:transparent;stroke-width:7;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.house .pin-line{stroke:#1E1410;stroke-width:1.5}
+.house .tag circle{fill:#FFFDF8;stroke:#1E1410;stroke-width:1.5}.house .tag text{font:600 12px/1 "IBM Plex Mono";text-anchor:middle;fill:#1E1410}
+.house .tag[data-k=queens] circle{fill:#1E1410}.house .tag[data-k=queens] text{fill:#fff}
+.house .tg{transform-box:fill-box;transform-origin:center}
+.tick{position:absolute;left:0;right:0;bottom:0;height:52px;background:#1E1410;color:#fff;overflow:hidden;font:500 16px/52px "IBM Plex Mono";letter-spacing:.08em;text-transform:uppercase;will-change:transform}
+.tick .row{position:absolute;left:0;top:0;white-space:nowrap;will-change:transform}
+.tick i{color:#F25B3A;font-style:normal;margin:0 18px}
+.bar{position:absolute;left:64px;bottom:76px;width:420px;display:flex;align-items:center;gap:4px;padding:6px;background:#1E1410;border-radius:20px;will-change:transform,opacity}
+.bar .lg{width:44px;height:44px;border-radius:14px;background:#F25B3A;display:grid;place-items:center}.bar .lg svg{width:28px}
+.bar .it2{flex:1;color:rgba(255,255,255,.8);font:600 13px/1 "Open Sans";text-align:center}
+.bar .cta{background:#F25B3A;color:#1E1410;font:800 15px/1 "Open Sans";padding:15px 18px;border-radius:14px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>{{LOGO}}</defs></svg>
+<div class="lt">
+ <div class="logo" id="logo"><svg class="mk" viewBox="0 0 {{MW}} 68"><use href="#a2q-mark"/></svg><svg class="wd" viewBox="0 0 {{WW}} 13"><use href="#a2q-word"/></svg></div>
+ <p class="eb" id="eb">Licensed general contractor · Queens</p>
+ <h1><span class="l"><span id="l0">Every room,</span></span><span class="l"><span id="l1">from <span class="it">attic</span></span></span><span class="l"><span id="l2">to <span class="it">Queens.</span></span></span></h1>
+ <p class="ph" id="ph"><b>(347) 292-9452</b> &nbsp;Free quotes</p>
+</div>
+<div class="sheet" id="sheet"><div class="grid">{{HOUSE}}</div>
+<div class="tb"><div><small>Contractor</small>A2Q Services</div><div><small>Drawing</small>Section A–Q</div><div><small>Location</small>Queens, NY</div></div></div>
+<div class="bar" id="bar"><span class="lg"><svg viewBox="0 0 {{MW}} 68"><use href="#a2q-mark-solid"/></svg></span><span class="it2">Remodels</span><span class="it2">Rooms</span><span class="it2">Call</span><span class="cta">Free quote</span></div>
+<div class="tick" id="tick"><div class="row" id="row">{{TICK}}</div></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const E=x=>1-Math.pow(1-cl(x),3);
+const SP=x=>{x=cl(x);return 1-Math.exp(-6.5*x)*Math.cos(9*x)};
+const fade=(t,s,d=.25)=>cl((t-s)/d);
+const lines=$$('.house .ln');const N=lines.length;
+const ROOMS={{ROOMS}};
+const order=ROOMS.map(r=>r.k).filter(k=>k!=='queens');
+const tags=order.concat('queens').map(k=>$(`.tag[data-k="${k}"] .tg`));
+function hl(k,a){$$(`.house .rm[data-k="${k}"] .f`).forEach(f=>f.style.fill=`rgba(242,91,58,${.26*a})`);
+ $$(`.house .rm[data-k="${k}"] .s`).forEach(f=>f.style.stroke=`rgba(242,91,58,${.55*a})`);
+ $$(`.house .rm[data-k="${k}"] .ln`).forEach(l=>l.style.stroke=a>.5?'#A8351A':'#1E1410');
+ const tg=$(`.tag[data-k="${k}"] circle`);if(tg&&k!=='queens')tg.style.fill=a>.5?'#F25B3A':'#FFFDF8';}
+const TW=$('#row').scrollWidth/2;
+function render(t){
+ const s=SP((t-.15)/1.1);$('#sheet').style.opacity=fade(t,.15,.3);$('#sheet').style.transform=`translate3d(0,${(1-s)*30}px,0) scale(${.96+.04*s})`;
+ lines.forEach((l,i)=>{const st=.45+i/N*2.0;l.style.strokeDashoffset=1-E((t-st)/.6)});
+ $('#logo').style.opacity=fade(t,.3,.35);$('#logo').style.transform=`translate3d(0,${(1-E((t-.3)/.6))*-16}px,0)`;
+ $('#eb').style.opacity=fade(t,.6,.35);
+ [0,1,2].forEach(i=>{$('#l'+i).style.transform=`translate3d(0,${(1-E((t-.7-i*.14)/.8))*112}%,0)`});
+ $('#ph').style.opacity=fade(t,1.5,.35);$('#ph').style.transform=`translate3d(0,${(1-E((t-1.5)/.6))*16}px,0)`;
+ tags.forEach((g,i)=>{const st=2.5+i*.07+(i===tags.length-1?.3:0);g.style.transform=`scale(${SP((t-st)/.55)})`});
+ $('.pin-line').style.opacity=fade(t,3.8,.3);
+ // scan
+ order.forEach((k,i)=>{const st=4.1+i*.14;const a=cl((t-st)/.08)*(1-cl((t-st-.22)/.12));hl(k,a)});
+ const wq=fade(t,6.3,.4);$$('.house .f,.house .fw').forEach(f=>{if(t>6.3)f.style.fill=`rgba(242,91,58,${.2*wq})`});
+ const tq=$('.tag[data-k="queens"] circle');tq.style.fill=t>6.3?'#F25B3A':'#1E1410';$('.tag[data-k="queens"] text').style.fill=t>6.3?'#1E1410':'#fff';
+ const tk=fade(t,.9,.3);$('#tick').style.transform=`translate3d(0,${(1-E((t-.9)/.5))*52}px,0)`;
+ const px=Math.round(Math.max(0,t-.9)*60);$('#row').style.transform=`translate3d(${-(px%TW)}px,0,0)`;
+ const b=SP((t-6.6)/.9);$('#bar').style.opacity=fade(t,6.6,.25);$('#bar').style.transform=`translate3d(0,${(1-b)*60}px,0)`;
+}
+window.render=render;render(0);
+</script></body></html>
