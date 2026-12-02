@@ -69,4 +69,4 @@ A single-file concept homepage for **a2qservices.com**, the website of A2Q Servi
 
 Beats: the sheet springs in and the house draws itself → logo, eyebrow and the three headline lines land → phone pill → tags pop A to Y with Q last on the peak → a scan lights each room in turn → the whole house glows and Q turns orange → the mobile tab bar rises. A ticker (licensed & insured, Serving Queens, phone, services) runs underneath at exactly 1px per frame.
 
-Live preview: **{{SITE}}**. `og:url` and the canonical point at this deploy so Facebook and LinkedIn show the video rather than re-scraping the old site. **At launch, find-and-replace `{{SITE}}` with `https://a2qservices.com` across `index.html`.**
+Live preview: **https://a2qservices.vercel.app**. `og:url` and the canonical point at this deploy so Facebook and LinkedIn show the video rather than re-scraping the old site. **At launch, find-and-replace `https://a2qservices.vercel.app` with `https://a2qservices.com` across `index.html`.**
